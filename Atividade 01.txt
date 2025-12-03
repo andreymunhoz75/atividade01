@@ -1,0 +1,80 @@
+1 - É uma linguagem de script para desenvolvimento de web.
+
+2 - Sim, mas ele foi feito para servidor web.
+
+3 - Conhecimento em programação e práticas de desenvolvimento, um ambiente configurado com servidor web, banco de dados, o interpretador do PHP e as IDEs.
+
+4 - <?php código ?>.
+
+5 - <?php 
+	$nome = "Nome"
+    ?>
+
+6 - a)	if..else
+if(isset($_POST["nome"]) && isset($_POST["idade"]) && isset($_POST["genero"])){
+    $nome = $_POST["nome"];
+    $idade = $_POST["idade"];
+    $genero = $_POST["genero"];
+} else {
+    unset($nome);
+    unset($idade);
+    unset($genero);
+}
+b)	for
+<?php
+// Exemplo prático: Imprimir números de 0 a 4
+for ($i = 0; $i < 5; $i++) {
+  echo "O valor de i é: " . $i . "<br>";
+}
+?>
+c)	while
+<?php
+$contador = 1; // Inicializa a variável contador
+ 
+while ($contador <= 5) { // Condição: enquanto contador for menor ou igual a 5
+  echo $contador . "<br>"; // Imprime o valor atual do contador
+  $contador++; // Incrementa o contador em 1 (equivalente a $contador = $contador + 1)
+}
+?>
+
+7.	Qual a sintaxe para a criação de funções com PHP?
+function saudar($nome) {
+    return "Olá, " . $nome . "!";
+}
+ 
+echo saudar("Mundo"); // Saída: Olá, Mundo!
+
+8.	Para manipulação de formulários, é possível passar informações do formulário para o PHP através dos métodos GET e POST. Explique o funcionamento de cada um deles.
+O método POST, onde os dados enviados não são visíveis nas URLs, ocultando possíveis importantes informações e permitindo o envio de longas informações. O GET é totalmente o contrário disso.
+
+9.	Como escrever mensagens na tela do usuário com PHP?
+Pode utilizar os comandos echo ou print.
+Exemplo:
+ECHO:
+<?php
+// Exemplo básico
+echo "Olá, mundo!";
+ 
+// Exibindo variáveis e HTML
+$usuario = "Visitante";
+echo "<h1>Bem-vindo, " . $usuario . "!</h1>";
+echo "<p>Esta é uma mensagem de exemplo.</p>";
+ 
+// Múltiplos parâmetros (sem parênteses)
+echo "Parâmetro 1", "Parâmetro 2", "Parâmetro 3";
+?>
+ 
+PRINT
+<?php
+// Exemplo básico
+print "Esta é uma mensagem usando print.";
+ 
+// Exibindo variáveis
+$produto = "Notebook";
+print "<p>Você comprou um " . $produto . ".</p>";
+?>
+
+10.	Crie um exemplo básico de PHP que escreva “Hello World” na tela.
+<?php
+echo "Olá, mundo!";
+?>	
